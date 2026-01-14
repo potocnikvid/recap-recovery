@@ -1,0 +1,5 @@
+.git
+.fly
+node_modules
+.DS_Store
+*.log
